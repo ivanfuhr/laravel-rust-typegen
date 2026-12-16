@@ -20,7 +20,7 @@ laravel-rust = { version = "0.1", default-features = false, features = ["inertia
 laravel-rust-typegen-macros = { version = "0.2.0", path = "../typegen-macros" }
 oxc_allocator = "0.161.0"
 oxc_parser = "0.161.0"
-oxc_span = "0.161.0"
+oxc_span = "0.162.0"
 schemars = "1"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
